@@ -5,7 +5,7 @@
 #SBATCH -o submit_mcce4.log
 #SBATCH -e submit_mcce4.err       # DO NOT change the extension of this file
 #SBATCH --nodes=1
-#SBATCH --mem=12G                 # Adjust memory if needed
+#SBATCH --mem=4G                  # Adjust memory if needed
 #SBATCH --export=ALL
 
 #=============================================================================

@@ -4,10 +4,9 @@
 #SBATCH --job-name=stepM
 #SBATCH --output=stepM.log
 #SBATCH --nodes=1
-#SBATCH --cpus-per-task=20
 #SBATCH --ntasks=1
-#SBATCH --cpus-per-task=4         # Adjust number of cores if needed
-#SBATCH --mem=12G                 # Adjust memory if needed
+#SBATCH --cpus-per-task=1        # Adjust number of cores if needed
+#SBATCH --mem=4G                 # Adjust memory if needed
 #SBATCH --export=ALL
 
 #=============================================================================
