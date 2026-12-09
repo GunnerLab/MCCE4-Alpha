@@ -47,7 +47,7 @@ stepC="f"               # Run a custom script between step3 and step4   : If tru
 STEP1="$PYEX $MCBIN/step1.py -d $EPS --dry"
 STEP2="$PYEX $MCBIN/step2.py -d $EPS -l 1"
 STEP3="$PYEX $MCBIN/step3.py -d $EPS -s ngpb -p $CPUS -t $TMP"
-STEP4="$PYEX $MCBIN/step4.py --xts -i 7 -n 1"
+STEP4="$PYEX $MCBIN/step4.py --xts"
 
 # Optional MCCE script locations
 STEPM="/path/to/stepM.sh"         # Optional StepM: Bash script
